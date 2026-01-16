@@ -1,6 +1,9 @@
 # Port FE - Sorcerers Users' Group (Toronto) Newsletter - March 1980 to December 1982
 
-<img src="Images/port_fe_128.jpg" alt=""></td>
+<center>
+<img src="Images/port_fe_128.jpg" alt="">
+</center>
+
 During the early 1980's I was an active hardware-software developer for the Exidy Sorcerer computer and a member of the 
 Toronto Sorcerers Users' Group + co-editor.
 
